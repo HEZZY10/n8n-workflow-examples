@@ -8,21 +8,18 @@ APIs, and services — similar to Zapier but far more powerful and flexible.
 
 ## Workflows
 
-### 🔗 CRM Data Sync
-Automated contact syncing between lead sources and CRM platforms
-using webhooks and conditional routing.
+### 📨 Gmail to Telegram & Slack Notification Workflow
+Automated workflow that triggers on new Fiverr-related Gmail messages,
+formats the content, and instantly pushes notifications to both
+Telegram and Slack simultaneously.
 
-### 📧 Lead Nurture Sequence Trigger
-Webhook-triggered workflow that enrolls new leads into email/SMS
-sequences based on form submissions.
+**What was built:**
+- Gmail Trigger monitors incoming messages
+- Format Message node structures the data
+- Parallel output to Telegram and Slack
+- Workflow executed successfully in live test
 
-### 📊 Reporting Automation
-Auto-generates and delivers weekly performance summaries from
-CRM data to client email or Slack.
+![n8n Gmail Workflow](hez%20n8n%20fiverr%20workflow.png)
 
-## Skills
-n8n · Webhook Automation · API Integration · Conditional Logic ·
-Data Mapping · CRM Integrations
 
-## Hire Me
-[Morakinyo Hezekiah](https://www.upwork.com/freelancers/~0169e3ffab9e336e35?mp_source=share)
+
